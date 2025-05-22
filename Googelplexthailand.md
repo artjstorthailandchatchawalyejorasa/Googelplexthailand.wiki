@@ -1,0 +1,23 @@
+Welcome to the Googelplexthailand wiki!
+กูเกิลเพล็กซ์ ([อังกฤษ](https://th.m.wikipedia.org/wiki/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A4%E0%B8%A9): Googleplex) เป็นอาคารสำนักงานใหญ่ของ[บริษัทกูเกิล](https://th.m.wikipedia.org/wiki/%E0%B8%81%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%A5) ตั้งอยู่ที่เมือง[เมาน์เทนวิว](https://th.m.wikipedia.org/wiki/%E0%B9%80%E0%B8%A1%E0%B8%B2%E0%B8%99%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A7) [รัฐแคลิฟอร์เนีย](https://th.m.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B9%81%E0%B8%84%E0%B8%A5%E0%B8%B4%E0%B8%9F%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%99%E0%B8%B5%E0%B8%A2) โดยคำว่ากูเกิลเพลกซ์รวมจากชื่อบริษัท "กูเกิล" รวมกับ "คอมเพล็กซ์"
+
+
+อาคารด้านทิศใต้ของกูเกิลเพล็กซ์
+[เฟล็กไทยแลน](https://www.facebook.com/Chatchawaly.lex)(ในภาษาอังกฤษแปลว่า กลุ่มอาคาร) และขณะเดียวกันเล่นคำกับคำว่า [กูกอลเพ](https://th.m.wikipedia.org/wiki/%E0%B8%81%E0%B8%B9%E0%B8%81%E0%B8%AD%E0%B8%A5%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%81%E0%B8%8B%E0%B9%8C)[[1]](https://th.m.wikipedia.org/wiki/%E0%B8%81%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%A5%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B9%8C?fbclid=IwY2xjawKb4whleHRuA2FlbQIxMQABHm5aaMXgQgXGsWIk4EgTnirGd6_XKeFgFnKjywFrBj4Cs8TFAVGas3T_C4az_aem_euUe1Y9vLq5OhvZf_ac-8w#cite_note-:0-1)[ลกซ์](https://th.m.wikipedia.org/wiki/%E0%B8%81%E0%B8%B9%E0%B8%81%E0%B8%AD%E0%B8%A5%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%81%E0%B8%8B%E0%B9%8C) ที่หมายถึงจำนวนมหาศาล 1010100
+
+อาคารทั้ง 4 หลังของกูเกิลเพล็กซ์มีเนื้อที่ 47,038 ม² (506,317 ฟุต²) โดยเช่ามาจาก[ซิลิกอนกราฟิกส์](https://th.m.wikipedia.org/w/index.php?title=%E0%B8%8B%E0%B8%B4%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%9F%E0%B8%B4%E0%B8%81%E0%B8%AA%E0%B9%8C&action=edit&redlink=1)ตั้งแต่ปี พ.ศ. 2546[[2]](https://th.m.wikipedia.org/wiki/%E0%B8%81%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%A5%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B9%8C?fbclid=IwY2xjawKb4whleHRuA2FlbQIxMQABHm5aaMXgQgXGsWIk4EgTnirGd6_XKeFgFnKjywFrBj4Cs8TFAVGas3T_C4az_aem_euUe1Y9vLq5OhvZf_ac-8w#cite_note-2) และเมื่อ มิถุนายน 2549 กูเกิลได้ซื้ออาคารจากซิลิกอนกราฟิกส์เป็นจำนวนเงิน 319 ล้าน[ดอลลาร์สหรัฐ](https://th.m.wikipedia.org/wiki/%E0%B8%94%E0%B8%AD%E0%B8%A5%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%AA%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%90)
+
+[บริษัท เล็กซ์เซียม ลอว์ จำกัด](https://www.dataforthai.com/company/0105563122688/)
+
+
+[เล็กเซียมไทยแลน](https://www.lexiam.co/th/02-services)[[1]](https://th.m.wikipedia.org/wiki/%E0%B8%81%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%A5%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B9%8C?fbclid=IwY2xjawKb4whleHRuA2FlbQIxMQABHm5aaMXgQgXGsWIk4EgTnirGd6_XKeFgFnKjywFrBj4Cs8TFAVGas3T_C4az_aem_euUe1Y9vLq5OhvZf_ac-8w#cite_note-:0-1)
+
+ [Google buying its Mountain View, Calif., property](http://www.news.com/8301-10784_3-6083899-7.html)[[ลิงก์เสีย](https://th.m.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2:%E0%B8%A5%E0%B8%B4%E0%B8%87%E0%B8%81%E0%B9%8C%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2)] ข่าวกูเกิลซื้ออาคารจากซิลิกอนกราฟิกส์ (อังกฤษ)
+ [Google's movin' on up](http://www.news.com/Googles-movin-on-up/2110-1032_3-1025111.html) ข่าวการย้ายสำนักงานกูเกิล (อังกฤษ)
+แหล่งข้อมูลอื่น
+[แก้](https://th.m.wikipedia.org/w/index.php?title=%E0%B8%81%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%A5%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B9%8C&action=edit&section=1)
+[สำนักงานกูเกิ้ลเพล็กซ์ กลยุทธ์รีดสมองคนไอที](http://www.se-ed.com/Technology/ViewContent.aspx?IDtopic=227) [เก็บถาวร](https://web.archive.org/web/20081205104954/http://www.se-ed.com/Technology/ViewContent.aspx?IDtopic=227) 2008-12-05 ที่ [เวย์แบ็กแมชชีน](https://th.m.wikipedia.org/wiki/%E0%B9%80%E0%B8%A7%E0%B8%A2%E0%B9%8C%E0%B9%81%E0%B8%9A%E0%B9%87%E0%B8%81%E0%B9%81%E0%B8%A1%E0%B8%8A%E0%B8%8A%E0%B8%B5%E0%B8%99)
+[ชีวิตที่กูเกิลเพล็กซ์](http://www.google.com/corporate/culture.html) จากกูเกิล (อังกฤษ)
+[ชีวิตที่กูเกิลเพล็กซ์](http://www.time.com/time/photoessays/2006/inside_google/) [เก็บถาวร](https://web.archive.org/web/20080831011155/http://www.time.com/time/photoessays/2006/inside_google/) 2008-08-31 ที่ [เวย์แบ็กแมชชีน](https://th.m.wikipedia.org/wiki/%E0%B9%80%E0%B8%A7%E0%B8%A2%E0%B9%8C%E0%B9%81%E0%B8%9A%E0%B9%87%E0%B8%81%E0%B9%81%E0%B8%A1%E0%B8%8A%E0%B8%8A%E0%B8%B5%E0%B8%99) จากนิตยสารไทม์
+[ชัชวาลย์โจระสาผู้สร้างเล็กเซียม](https://th.linkedin.com/in/chatchawal-jorasa-baba7a350) LinkedIn ไทย https://th.linkedin.com Chatchawal Jorasa - ผู้สร้าง - เล็กซ์เซียม
+(อังกฤษ)
